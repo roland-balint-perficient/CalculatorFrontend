@@ -1,18 +1,33 @@
-<h1>Welcome to Calculator!</h1>
 
-<input type="text" [(ngModel)]="firstNumber" placeholder="First number" />
-<br>
-<br>
-<input type="text" [(ngModel)]="secondNumber" placeholder="Second number" />
-<br>
-<br>
+<div class = "calculator-container">
+<h1>Calculator!</h1>
 
-<button (click)="calculate('add')" id="add-button">+</button>
-<button (click)="calculate('subtract')" id="subtract-button">-</button>
-<button (click)="calculate('multiply')" id="multiply-button">*</button>
-<button (click)="calculate('divide')" id="divide-button">/</button>
+<div class = "calculator">
+  <span class="number-display">00000000</span>
+  <span class="active-operation-display">?</span>
 
-<p>Result: </p><span id="result"></span>
+  <div class = "number-button-container">
+    <button class="number-button-0" (click)="numberButtonPressed(0)">0</button>
+    <button class="number-button-1" (click)="numberButtonPressed(1)">1</button>
+    <button class="number-button-2" (click)="numberButtonPressed(2)">2</button>
+    <button class="number-button-3" (click)="numberButtonPressed(3)">3</button>
+    <button class="number-button-4" (click)="numberButtonPressed(4)">4</button>
+    <button class="number-button-5" (click)="numberButtonPressed(5)">5</button>
+    <button class="number-button-6" (click)="numberButtonPressed(6)">6</button>
+    <button class="number-button-7" (click)="numberButtonPressed(7)">7</button>
+    <button class="number-button-8" (click)="numberButtonPressed(8)">8</button>
+    <button class="number-button-9" (click)="numberButtonPressed(9)">9</button>
+  </div>
 
+  <div class = "operation-button-container">
+    <button class="operation-button-add"      (click)="operationButtonPressed('add')">+</button>
+    <button class="operation-button-subtract" (click)="operationButtonPressed('subtract')">-</button>
+    <button class="operation-button-multiply" (click)="operationButtonPressed('multiply')">*</button>
+    <button class="operation-button-divide"   (click)="operationButtonPressed('divide')">/</button>
+    <button class="operation-button-clear"    (click)="clearButtonPressed()">clear</button>
+    <button class="operation-button-equals"   (click)="equalsButtonPressed()">=</button>
+  </div>
+</div>
+</div>
 
 <router-outlet />

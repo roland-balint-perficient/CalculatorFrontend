@@ -16,6 +16,22 @@ export class App {
 
   constructor(private http: HttpClient) {}  // upon creation,  inject an instance of HttpClient
 
+  numberButtonPressed(number: number) {
+    console.log('Number button pressed:', number);
+  }
+
+  operationButtonPressed(operation: string) {
+    console.log('Operation button pressed:', operation);
+  }
+
+  clearButtonPressed() {
+    console.log('Clear button pressed');
+  }
+
+  equalsButtonPressed() {
+    console.log('Equals button pressed');
+  }
+
   calculate(operation: string) {
     const url = `https://localhost:7117/Calculator/${operation}?num1=${this.firstNumber}&num2=${this.secondNumber}`;
     this.http.get<number>(url).subscribe({

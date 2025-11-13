@@ -1,0 +1,110 @@
+button {
+    background-color: #CBDCEB; 
+    border: 1px solid;
+    border-radius: 4px;
+    font-family: monospace;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+button:hover {
+    background-color: #F5EFE6;
+}
+
+
+.calculator-container {
+    display: grid;
+    place-items: center;
+}
+
+.calculator {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas:
+        "num-dis num-dis num-dis num-dis num-dis .       act-dis act-dis"
+        ".       .       .       .       .       .       .       .      "
+        "num-con num-con num-con .       ope-con ope-con ope-con ope-con"
+        "num-con num-con num-con .       ope-con ope-con ope-con ope-con"
+        "num-con num-con num-con .       ope-con ope-con ope-con ope-con"
+        "num-con num-con num-con .       ope-con ope-con ope-con ope-con";
+    width: 400px;
+    height: 300px;
+    background-color: #6D94C5;
+    border: 2px solid #E8DFCA;
+    border-radius: 12px;
+}
+
+.number-display {
+    grid-area: num-dis;
+    font-size: 40px;
+    text-align: center;
+}
+
+.active-operation-display {
+    grid-area: act-dis;
+    font-size: 40px;
+    text-align: center;
+}
+
+.number-button-container {
+    grid-area: num-con;
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-areas:
+        "no7-btn no8-btn no9-btn"
+        "no4-btn no5-btn no6-btn"
+        "no1-btn no2-btn no3-btn"
+        ".       no0-btn .      ";
+    place-items: center;
+}
+
+.number-button-0 { grid-area: no0-btn; }
+.number-button-1 { grid-area: no1-btn; }
+.number-button-2 { grid-area: no2-btn; }
+.number-button-3 { grid-area: no3-btn; }
+.number-button-4 { grid-area: no4-btn; }
+.number-button-5 { grid-area: no5-btn; }
+.number-button-6 { grid-area: no6-btn; }
+.number-button-7 { grid-area: no7-btn; }
+.number-button-8 { grid-area: no8-btn; }
+.number-button-9 { grid-area: no9-btn; }
+
+.number-button-container button {
+    width: 100%;
+    height: 100%;
+    font-size: 20px;
+}
+
+.operation-button-container {
+    grid-area: ope-con;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-areas:
+        "add-btn . cle-btn"
+        "sub-btn . ."
+        "mul-btn . equ-btn"
+        "div-btn . equ-btn";
+    place-items: center;
+}
+
+.operation-button-add { grid-area: add-btn; }
+.operation-button-subtract { grid-area: sub-btn; }
+.operation-button-multiply { grid-area: mul-btn; }
+.operation-button-divide { grid-area: div-btn; }
+.operation-button-clear { grid-area: cle-btn; }
+.operation-button-equals { grid-area: equ-btn; }
+
+.operation-button-container button {
+    width: 100%;
+    height: 100%;
+    font-size: 20px;
+}
